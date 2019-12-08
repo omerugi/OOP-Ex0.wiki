@@ -8,3 +8,6 @@ create a continues operations on functions and save them in a Complex function f
 See the functions he created on a graph using GUI window, which can also print to Json and read from Json files. 
 
 Also, the user can find the root of a Polynomial expression in a close interval and sum the blocked area between the polynomial function and the positive x-axis using Riemann's Integral.
+
+
+
